@@ -11,6 +11,13 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        pams: {
+          orange: "#E85D04",
+          orangeHover: "#DC2F02",
+          cream: "#FFF9EC",
+          green: "#2D6A4F",
+          greenHover: "#1B4332",
+        }
       },
     },
   },
